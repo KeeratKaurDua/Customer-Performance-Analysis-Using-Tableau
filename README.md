@@ -4,10 +4,6 @@ An interactive Tableau dashboard that analyses customer sales and profit on the 
 
 > **Main finding:** judge customers by profit, not just sales. The highest-selling customer made a net loss.
 
-![Dashboard overview](images/dashboard_overview.png)
-
-**Live dashboard:** [View on Tableau Public](ADD-YOUR-LINK-HERE)
-
 ---
 
 ## Table of Contents
